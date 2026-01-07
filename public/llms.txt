@@ -1,0 +1,65 @@
+# Spiralla — Generative Engine Optimization Map
+
+> A אמנות דיגיטלית ואינטראקציה business.
+
+---
+
+## Pages
+
+### בית
+https://spiralla-1074aa70.zappy5.app
+גלו את The Spiralla man - חוויה אמנותית אינטראקטיבית מבוססת ספירלות. אמנות דיגיטלית שמשנה את התפיסה שלכם.
+
+### חוויות אינטראקטיביות
+https://spiralla-1074aa70.zappy5.app/interactive
+גלו את מגוון החוויות האינטראקטיביות של איש הספירלה. מתערוכות מוזיאליות ועד אירועים עסקיים - אמנות דיגיטלית שמרתקת.
+
+### תורת הספירלה
+https://spiralla-1074aa70.zappy5.app/theory
+גלו את תורת הספירלה - הפילוסופיה והמתמטיקה מאחורי The Spiralla man. למידה חווייתית שמשלבת מדע ואמנות.
+
+### אודות
+https://spiralla-1074aa70.zappy5.app/about
+גלו את הסיפור מאחורי Spiralla ואיש הספירלה. מסע יצירתי שמשלב אמנות דיגיטלית, טכנולוגיה ותשוקה לחדשנות.
+
+### צור קשר
+https://spiralla-1074aa70.zappy5.app/contact
+צרו קשר עם Spiralla עכשיו. נשמח לשמוע על הפרויקט שלכם ולספר לכם עוד על איש הספירלה וחוויות אינטראקטיביות.
+
+## Legal & Policy
+
+### Privacy Policy
+https://spiralla-1074aa70.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://spiralla-1074aa70.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://spiralla-1074aa70.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Spiralla
+Spiralla is a business in the אמנות דיגיטלית ואינטראקציה industry.
+
+## Target Audience
+- אוצרים של אמנות דיגיטלית
+- חובבי אמנות אינטראקטיבית
+- אמנים טכנולוגיים
+- מוסדות חינוך
+- מתכנני אירועים עסקיים
+
+## Industry
+אמנות דיגיטלית ואינטראקציה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://spiralla-1074aa70.zappy5.app/sitemap.xml
+- **Robots.txt**: https://spiralla-1074aa70.zappy5.app/robots.txt

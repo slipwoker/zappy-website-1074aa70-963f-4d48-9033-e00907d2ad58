@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spiralla-1074aa70.zappy5.app/sitemap.xml
